@@ -1,0 +1,5 @@
+ALTER TABLE customer.customer
+DROP COLUMN id;
+
+ALTER TABLE customer.customer
+ADD COLUMN id SERIAL NOT NULL PRIMARY KEY;

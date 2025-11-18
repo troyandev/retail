@@ -1,0 +1,1 @@
+ALTER TABLE product.product ADD pricing_store_id int;

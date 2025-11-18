@@ -1,0 +1,1 @@
+ALTER TABLE pricing.store ADD "phone_number" int NULL;

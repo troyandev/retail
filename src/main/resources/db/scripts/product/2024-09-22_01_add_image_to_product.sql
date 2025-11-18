@@ -1,0 +1,1 @@
+ALTER TABLE product.product ADD image_key varchar(36) NULL;

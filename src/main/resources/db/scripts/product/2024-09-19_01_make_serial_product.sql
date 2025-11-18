@@ -1,0 +1,5 @@
+ALTER TABLE product.product
+DROP COLUMN id;
+
+ALTER TABLE product.product
+ADD COLUMN id SERIAL NOT NULL PRIMARY KEY;

@@ -1,0 +1,1 @@
+alter table pricing.stall alter column "vendor-vendor_id" set not null;

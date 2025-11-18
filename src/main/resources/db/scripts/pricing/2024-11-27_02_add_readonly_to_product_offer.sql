@@ -1,0 +1,1 @@
+ALTER TABLE pricing.product_offer ADD "read_only" boolean NULL;

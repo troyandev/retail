@@ -1,0 +1,1 @@
+ALTER TABLE pricing.stall ADD image_key varchar(36) NULL;

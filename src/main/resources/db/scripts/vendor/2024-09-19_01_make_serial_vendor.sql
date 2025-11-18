@@ -1,0 +1,5 @@
+ALTER TABLE vendor.vendor
+DROP COLUMN id;
+
+ALTER TABLE vendor.vendor
+ADD COLUMN id SERIAL NOT NULL PRIMARY KEY;

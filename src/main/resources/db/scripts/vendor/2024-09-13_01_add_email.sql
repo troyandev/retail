@@ -1,0 +1,1 @@
+alter table vendor.vendor add "email" text not null;

@@ -1,0 +1,1 @@
+ALTER TABLE pricing.product_offer ALTER COLUMN "description" DROP NOT NULL;

@@ -1,0 +1,1 @@
+alter table pricing.stall add "basic-address_id" int not null;

@@ -1,0 +1,6 @@
+INSERT INTO customer.CUSTOMER("id","name","email","phone_number", "basic-address_id",
+"version", "created_at", "created_by", "updated_at", "updated_by")
+
+values
+(1,'User', 'test@gmail.com', 1111111, 1,
+1, NOW(), 'test@mail.com',null, null);
